@@ -47,15 +47,14 @@ Because builds are made after every pull request we will do weekly reviews to ch
         1. Since builds are only generated when a repository is committed, first we check for any new commits. 
         2. Run the build and check for any known issues related to the new feature and perform regression testing on any old known issues.
         3. Alert the devs of any issues if they arise.
+### Ad Hoc Testing
+1. Perform specialized tests as requested by dev team.
+2. Determine the appropriate level of communication to report the  results of those tests
 
-
-
-
-
-
-
-
-
+### Pre-deliverable Testing
+1. In the 2-3 before a deliverable is due, the testing team and the dev team will meet to discuss and look over the latest build.
+2. Common and program breaking bugs will be tested.
+3. Any bugs found will be assigned to a dev to be resolved and retested.
 Weekly review of bugs:
 
 Verify that “fixed” bugs are really fixed and do not persist.
