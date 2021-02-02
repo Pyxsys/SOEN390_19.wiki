@@ -69,10 +69,10 @@ The table below outlines the probability of each risk occurring and the impact i
 | 5 | Improperly formatted transaction received. | High | Medium | Medium | Enforce the use of a standard acceptable format on client and server. |
 | 6 | System is unpowered/goes offline unexpectedly. | Low | High | High | Use of logs to track actions performed on the system. Regular back-up creation. |
 | 7 | UI is unintuitive/Steep application learning curve. | Medium | High | Low | Provide multiple mock-ups and testing of UI. Implement tutorials and tool tips. |
-| 8 | Poor elicitation of requirements and risks | Medium | High | Medium | Produce several documents and consistent meetings to clarify requirements |
-| 9 | Bike produced with defected parts | Low | Medium | High |  |
-| 10 | Features requiring the implementation of incompatible software. | Medium | Medium | Medium | Produce code that is decoupled and modular |
-| 11 | Inability to complete requirements/features by established deadline. | High | Medium | Medium | enforce consistent progress updates on active tasks |
+| 8 | Poor elicitation of requirements and risks | Medium | High | Medium | Produce several documents and consistent meetings to clarify requirements. |
+| 9 | Bike produced with defected parts | Low | Medium | High | Enforce a quality check before introducing parts into the system. |
+| 10 | Features requiring the implementation of incompatible software. | Medium | Medium | Medium | Produce code that is decoupled and modular. |
+| 11 | Inability to complete requirements/features by established deadline. | High | Medium | Medium | Enforce consistent progress updates on active tasks. |
 
 **Risk Item Impact Matrix**
 <table><tbody><tr><td rowspan="4">Impact</td><td>High</td><td>Y: 1, 6</td><td>R: 4, 7, 8</td><td>R: </td></tr><tr><td>Medium</td><td>G: 5, 9</td><td>Y: 2, 10</td><td>R: 11</td></tr><tr><td>Low</td><td>G: </td><td>G: 3</td><td>Y: </td></tr><tr><td></td><td>Low</td><td>Medium</td><td>High</td></tr><tr><td></td><td colspan="4">Probability</td></tr></tbody></table>
@@ -104,8 +104,20 @@ For each major risk, one of the following approaches will be selected to address
 For each risk that will be mitigated, the project team will identify ways to prevent the risk from occurring or reduce its impact or probability of occurring.  This may include prototyping, adding tasks to the project schedule, adding resources, etc.
 For each major risk that is to be mitigated or that is accepted, a course of action will be outlined for the event that the risk does materialize in order to minimize its impact.
 
+| ID | Risk Description | Risk Mitigation | Risk Contingency | Approach |
+|:--:|:-----------------|:----------------|:-----------------|:--------:|
+| 1 | Unauthorized privileged user access. |  Roles are properly set. Admin’s privileged access defined and tested. | - | Avoid |
+| 2 | Implementing a disruptive feature to organizations performance. | Consult with users, client, and development team to effectively determine product requirements | - | Mitigate |
+| 3 | Data leaked to the public. | Encrypt information | - | Accept |
+| 4 | Inconsistency/decoupling between database and instance values. | Safe multithreading practices enforced in development. Rigorous time-sensitive testing. | Code must be reviewed to pinpoint the cause of the decoupling and resolve it. | Mitigate |
+| 5 | Improperly formatted transaction received. | Enforce the use of a standard acceptable format on client and server. | Notify the sender of the accepted format and ask to resend. | Transfer |
+| 6 | System is unpowered/goes offline unexpectedly. | Use of logs to track actions performed on the system. Regular back-up creation. | - | Mitigate |
+| 7 | UI is unintuitive/Steep application learning curve. | Provide multiple mock-ups and testing of UI. Implement tutorials and tool tips. | Give one-on-one tutorials to staff to guide them through features. | Mitigate |
+| 8 | Poor elicitation of requirements and risks | Produce several documents and consistent meetings to clarify requirements. | Requirements must be elicited again to achieve the requested result. | Mitigate |
+| 9 | Bike produced with defected parts | Enforce a quality check before introducing parts into the system. | - | Mitigate |
+| 10 | Features requiring the implementation of incompatible software. | Produce code that is decoupled and modular. | - | Avoid |
+| 11 | Inability to complete requirements/features by established deadline. | Enforce consistent progress updates on active tasks. | Prioritize more important requirements and use the time left over to work on the remaining tasks. | Accept |
 
-## 2.5 Risk Monitoring, Controlling, and Reporting
 # 3 Tools And Practices
 A Risk Log will be maintained by the project manager and will be reviewed as a standing agenda item for project team meetings.
 
