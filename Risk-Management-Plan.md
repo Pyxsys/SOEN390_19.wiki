@@ -1,9 +1,14 @@
-# RISK MANAGEMENT PLAN 
-Version 1.1 <br /> 02/02/2021
+# Risk Management Plan
+### **Version 1.1** <br />
+02/02/2021
 ***
 ## Version History
 | Version # | Implemented By | Revision Date | Approved By | Approval Date | Reason |
 |:----------|:---------------|:-------------:|:------------|:-------------:|:-------|
+| 1.0 | Nirmal Randhawa | 01/50/21 | Pierre-Alexis Barras| 01/027/21 | Initial Risk Management Plan Draft |
+| 1.1 | Pierre-Alexis Barras | 02/02/21 | Pierre-Alexis Barras | 02/02/21 | Sprint 1 Release Risk Management Plan |
+
+**UP Template Version:** 11/30/06
 
 # 1 INTRODUCTION
 ## 1.1 PURPOSE OF THE RISK MANAGEMENT PLAN
