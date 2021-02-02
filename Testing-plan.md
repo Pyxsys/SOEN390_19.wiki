@@ -17,11 +17,11 @@ We will be using JUnit as one of our testing frameworks for our Unit tests. The 
 
 We will also be using Jest as one of our testing frameworks for our Unit tests. Jest is a JavaScript unit testing framework which aims for simplicity. We decided to use Jest for several reasons, the first reason is because it works well with Node JS which we plan on using as well. Jest also seems to be good because it seems to promote itself as something easy to set up. More information about Jest can be found at https://jestjs.io/.
 
-## 1.2 Test Execution on Pull Requests
+## 1.2 Test Execution on Pull Requests  (subject to change)
 
 For our project we will be using Travis CI. Travis is a continuous integration service which can be used to build and test repositories in GitHub. We will most likely be using this because this is what we have the most amount of experience with. It has very good integration with GitHub and can be run on projects using Java and JavaScript which is what we need. for our project. It can also be connected with coverage and static analyzers.
 
-## 1.3 Code coverage
+## 1.3 Code coverage (subject to change)
 
 With regards to code coverage we will be using OpenClover. OpenClover is a code coverage program which can be used on Java and JavaScript which is good for us since our program will most likely be using both. Information about OPenClover can be found at http://openclover.org/index.
 # 2. Weekly activities
@@ -84,3 +84,17 @@ Generate a weekly report of fixed bugs (if needed).
 2. Bugs will be reassigned to the developer to whom the commit belonged to.
 3. Bugs are retested to ensure the issue is resolved
 4. If the is of level B or greater it is retested before the next deliverable.
+
+#6 Reports 
+Reports should be made by the person who found the bug and take a the following format.
+
+**Label: Bug**
+**Severity:**
+**Type:** (Select all that apply and add your own if need be)
+**Estimated fixed by date:**
+
+**Description of Bug:**
+
+**Steps to Reproduce:**
+
+**Probable Cause:**
