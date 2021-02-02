@@ -1,10 +1,7 @@
 # QA TEAM (and areas of responsibility) 
 1. QA Lead: Nathan Ziri
- -1. Mobile phone : 514-___-____
- -1. Email addresses : NathanZiri@hotmail.com
-2. Internal Testers 
- -2. Elias
- -2. Michael C
+ -a. Mobile phone : 514-___-____
+ -b. Mobile phone : 514-___-____
 
 # 1 Testing Procedure
 
