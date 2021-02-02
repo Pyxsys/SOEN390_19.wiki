@@ -1,4 +1,3 @@
-# Risk Management Plan
 ### **Version 1.1** <br />
 02/02/2021
 ***
