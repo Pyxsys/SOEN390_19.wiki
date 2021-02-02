@@ -32,7 +32,7 @@ Because builds are made after every pull request we will do weekly reviews to ch
 
 # Testing procedure
 
-# General Approach
+### General Approach
 1. Basic Responsibilities of Test Team 
     1. Bugs
        1. When a build is pushed to the repository, if the build is successfully pushed without issues the test team will try the branch and check for bugs. 
