@@ -39,12 +39,20 @@ Because builds are made after every pull request we will do weekly reviews to ch
         2. If bugs are found the dev team is alerted of the bug and how to reproduce it.
         3. The dev team then researches the why the bug occurred
         4. Dev team resolves the Issue
+
 ### Daily Activities 
 1. Basic Responsibilities of Test Team 
     1. The Build 
         1. Since builds are only generated when a repository is committed, first we check for any new commits. 
         2. Run the build and check for any known issues related to the new feature and perform regression testing on any old known issues.
         3. Alert the devs of any issues if they arise.
+
+### Weekly Activities 
+1. Weekly Tests
+    1. Tests will be continually run throughout the week. reports will subsequently be made.
+    2. The dev and testing team will have weekly meetings in which they can discuss about any bugs they have come across.
+    3. If there are recurring bugs we will assign them to the devs to be resolved.
+
 ### Ad Hoc Testing
 1. Perform specialized tests as requested by dev team.
 2. Determine the appropriate level of communication to report the  results of those tests
@@ -68,9 +76,8 @@ Generate a weekly report of fixed bugs (if needed).
 1. Graphical: Components appearing in the wrong colors or in the wrong position.
 2. Database: Giving users access to data they should not have access to, not attributing documents to the proper creator, incorrect data being displayed.
 3. Security, Ex: Backdoor to user accounts, data breach vulnerabilities.
-4. Lag, Ex: slow load times,excessive buffering.
+4. Lag, Ex: slow load times, excessive buffering.
 5. User health and safety, Ex: Unintended strobing light.
-
 
 # 5 Bug Tracking 
 1. The testers will classify all the bugs.
