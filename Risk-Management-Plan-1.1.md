@@ -47,7 +47,7 @@ The risks identified can all pose a threat to the system however there are some 
 ### 2.3.1 Qualitative Risk Analysis
 The probability and impact of occurrence for each identified risk will be assessed by the project manager, with input from the project team using the following approach: 
 Each identified risk will be assigned both a probability and impact attribute varying from _High_, _Medium_, and _Low_. The risk items will then be placed in a 3x3 impact matrix.
-Risks that fall within the _**(R)**ed_ and _**(Y)**ellow_ zones will have risk response planning which may include both a risk mitigation and a risk contingency plan.
+Risks that fall within the _(R)ed_ and _(Y)ellow_ zones will have risk response planning which may include both a risk mitigation and a risk contingency plan.
 
 **Probability**
 - **High** – Greater than 70% probability of occurrence
@@ -78,14 +78,33 @@ The table below outlines the probability of each risk occurring and the impact i
 <table><tbody><tr><td rowspan="4">Impact</td><td>High</td><td>Y: 1, 6</td><td>R: 4, 7, 8</td><td>R: </td></tr><tr><td>Medium</td><td>G: 5, 9</td><td>Y: 2, 10</td><td>R: 11</td></tr><tr><td>Low</td><td>G: </td><td>G: 3</td><td>Y: </td></tr><tr><td></td><td>Low</td><td>Medium</td><td>High</td></tr><tr><td></td><td colspan="4">Probability</td></tr></tbody></table>
 
 ### 2.3.2 Quantitative Risk Analysis
-Analysis of risk events that have been prioritized using the qualitative risk analysis process and their effect on project activities will be estimated, a numerical rating applied to each risk based on this analysis, and then documented in this section of the risk management plan.
+Analysis of risk events that have been prioritized using the qualitative risk analysis process and their effect on project activities will be estimated, a numerical rating applied to each risk based on this analysis, and then documented in this section of the risk management plan. A lower number signifies greater importance.
 | ID | Risk Description | Risk Level |
 |:--:|:-----------------|:----------:|
-| 1 | Unauthorized privileged user access. | Low |
-| 2 | Implementing a disruptive feature to organizations performance. | Medium |
-| 3 | Data leaked to the public. | Medium |
+| 1 | Unauthorized privileged user access. | 1 |
+| 2 | Implementing a disruptive feature to organizations performance. | 2 |
+| 3 | Data leaked to the public. | 9 |
+| 4 | Inconsistency/decoupling between database and instance values. | 8 |
+| 5 | Improperly formatted transaction received. | 5 |
+| 6 | System is unpowered/goes offline unexpectedly. | 6 |
+| 7 | UI is unintuitive/Steep application learning curve. | 7 |
+| 8 | Poor elicitation of requirements and risks | 7|
+| 9 | Bike produced with defected parts | 9|
+| 10 | Features requiring the implementation of incompatible software. | 2|
+| 11 | Inability to complete requirements/features by established deadline. | 5 |
 
 ## 2.4 Risk Response Planning
+Each major risk (those falling in the (R)ed & (Y)ellow zones) will be assigned to a project team member for monitoring purposes to ensure that the risk will not “fall through the cracks”.  
+For each major risk, one of the following approaches will be selected to address it:
+- **Avoid** – eliminate the threat by eliminating the cause
+- **Mitigate** – Identify ways to reduce the probability or the impact of the risk
+- **Accept** – Nothing will be done 
+- **Transfer** – Make another party responsible for the risk (buy insurance, outsourcing, etc.)
+
+For each risk that will be mitigated, the project team will identify ways to prevent the risk from occurring or reduce its impact or probability of occurring.  This may include prototyping, adding tasks to the project schedule, adding resources, etc.
+For each major risk that is to be mitigated or that is accepted, a course of action will be outlined for the event that the risk does materialize in order to minimize its impact.
+
+
 ## 2.5 Risk Monitoring, Controlling, and Reporting
 # 3 Tools And Practices
 A Risk Log will be maintained by the project manager and will be reviewed as a standing agenda item for project team meetings.
