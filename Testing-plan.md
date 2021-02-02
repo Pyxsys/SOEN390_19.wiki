@@ -72,3 +72,8 @@ Generate a weekly report of fixed bugs (if needed).
 5. User health and safety, Ex: Unintended strobing light.
 
 
+# 5 Bug Tracking 
+1. The testers will classify all the bugs.
+2. Bugs will be reassigned to the developer to whom the commit belonged to.
+3. Bugs are retested to ensure the issue is resolved
+4. If the is of level B or greater it is retested before the next deliverable.
