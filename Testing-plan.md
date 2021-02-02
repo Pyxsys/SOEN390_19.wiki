@@ -59,7 +59,7 @@ Verify that “fixed” bugs are really fixed and do not persist.
 Rank bugs relative to their urgency as well as the progress of the project as a whole.
 Generate a weekly report of fixed bugs (if needed).
 
-#4. Bug Classification 
+# 4. Bug Classification 
 ###Severity
 1. “A” bugs are bugs that: causes the program to crash, breaches user security and data, allows users back-end functionality they should not have access to, disables major functionality.
 2. “B” bugs are bugs that: disable minor functionality, allow users to use the program as normal with exception of affected components, and can be corrected by restarting the program.
