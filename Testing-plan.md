@@ -60,11 +60,11 @@ Rank bugs relative to their urgency as well as the progress of the project as a 
 Generate a weekly report of fixed bugs (if needed).
 
 # 4. Bug Classification 
-###Severity
+### Severity
 1. “A” bugs are bugs that: causes the program to crash, breaches user security and data, allows users back-end functionality they should not have access to, disables major functionality.
 2. “B” bugs are bugs that: disable minor functionality, allow users to use the program as normal with exception of affected components, and can be corrected by restarting the program.
 3. “C” bugs are bugs that: cause minor graphical issues, lag the program but not to an excessive extent.
-###Type
+### Type
 1. Graphical: Components appearing in the wrong colors or in the wrong position.
 2. Database: Giving users access to data they should not have access to, not attributing documents to the proper creator, incorrect data being displayed.
 3. Security, Ex: Backdoor to user accounts, data breach vulnerabilities.
