@@ -32,14 +32,21 @@ Because builds are made after every pull request we will do weekly reviews to ch
 
 # Testing procedure
 
+# Testing procedure
+
 ### General Approach
 1. Basic Responsibilities of Test Team 
     1. Bugs
        1. When a build is pushed to the repository, if the build is successfully pushed without issues the test team will try the branch and check for bugs. 
         2. If bugs are found the dev team is alerted of the bug and how to reproduce it.
-        3. The dev team then researches the why the bug occured
+        3. The dev team then researches the why the bug occurred
         4. Dev team resolves the Issue
-
+### Daily Activities 
+1. Basic Responsibilities of Test Team 
+    1. The Build 
+        1. Since builds are only generated when a repository is committed, first we check for any new commits. 
+        2. Run the build and check for any known issues related to the new feature and perform regression testing on any old known issues.
+        3. Alert the devs of any issues if they arise.
 
 
 
