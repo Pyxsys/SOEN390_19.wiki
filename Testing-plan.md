@@ -2,7 +2,9 @@
 1. QA Lead: Nathan Ziri
     1. Mobile phone : 514-___-____
     1. Email addresses : NathanZiri@hotmail.com
-
+2. Internal Testers 
+    2. Elias
+    2. Michael C
 
 # 1 Testing Procedure
 
