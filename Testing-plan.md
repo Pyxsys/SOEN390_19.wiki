@@ -30,9 +30,30 @@ With regards to code coverage we will be using OpenClover. OpenClover is a code 
 
 Because builds are made after every pull request we will do weekly reviews to check why builds failed (any). We will then set out to address these bugs and assign who will fix them.
 
+# Testing procedure
+
+# General Approach
+1. Basic Responsibilities of Test Team 
+    1. Bugs
+       1. When a build is pushed to the repository, if the build is successfully pushed without issues the test team will try the branch and check for bugs. 
+        2. If bugs are found the dev team is alerted of the bug and how to reproduce it.
+        3. The dev team then researches the why the bug occured
+        4. Dev team resolves the Issue
+
+
+
+
+
+
+
+
+
+
 Weekly review of bugs:
 
 Verify that “fixed” bugs are really fixed and do not persist.
 Rank bugs relative to their urgency as well as the progress of the project as a whole.
 Generate a weekly report of fixed bugs (if needed).
+
+
 
