@@ -30,9 +30,7 @@ With regards to code coverage we will be using OpenClover. OpenClover is a code 
 
 Because builds are made after every pull request we will do weekly reviews to check why builds failed (any). We will then set out to address these bugs and assign who will fix them.
 
-# Testing procedure
-
-# Testing procedure
+# 3. Testing procedure
 
 ### General Approach
 1. Basic Responsibilities of Test Team 
@@ -61,5 +59,16 @@ Verify that “fixed” bugs are really fixed and do not persist.
 Rank bugs relative to their urgency as well as the progress of the project as a whole.
 Generate a weekly report of fixed bugs (if needed).
 
+#4. Bug Classification 
+###Severity
+1. “A” bugs are bugs that: causes the program to crash, breaches user security and data, allows users back-end functionality they should not have access to, disables major functionality.
+2. “B” bugs are bugs that: disable minor functionality, allow users to use the program as normal with exception of affected components, and can be corrected by restarting the program.
+3. “C” bugs are bugs that: cause minor graphical issues, lag the program but not to an excessive extent.
+###Type
+1. Graphical: Components appearing in the wrong colors or in the wrong position.
+2. Database: Giving users access to data they should not have access to, not attributing documents to the proper creator, incorrect data being displayed.
+3. Security, Ex: Backdoor to user accounts, data breach vulnerabilities.
+4. Lag, Ex: slow load times,excessive buffering.
+5. User health and safety, Ex: Unintended strobing light.
 
 
