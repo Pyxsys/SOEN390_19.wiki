@@ -88,9 +88,9 @@ Generate a weekly report of fixed bugs (if needed).
 #6 Reports 
 Reports should be made by the person who found the bug and take a the following format.
 
-**Label: Bug**
-**Severity:**
-**Type:** (Select all that apply and add your own if need be)
+**Label: Bug **
+**Severity: **
+**Type:** (Select all that apply and add your own if need be) 
 **Estimated fixed by date:**
 
 **Description of Bug:**
@@ -98,3 +98,6 @@ Reports should be made by the person who found the bug and take a the following 
 **Steps to Reproduce:**
 
 **Probable Cause:**
+
+
+These will be added to the list of issues and should then be moved to the 
