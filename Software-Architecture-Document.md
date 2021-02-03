@@ -89,7 +89,7 @@ The database handles all information about storage and user authentication.
 
 # 5 LOGICAL VIEW
 
-So far only the Use.js model has been implemented. You can find below the UML diagram.
+So far only the User.js model has been implemented. You can find below the UML diagram.
 
 ![](https://user-images.githubusercontent.com/44130679/106691328-511e1c80-65a1-11eb-844f-e312bf531bbf.png)
 
