@@ -4,8 +4,8 @@
 ## Version History
 | Version # | Implemented By | Revision Date | Approved By | Approval Date | Reason |
 |:----------|:---------------|:-------------:|:------------|:-------------:|:-------|
-| 1.0 | Nirmal Randhawa | 01/50/21 | Pierre-Alexis Barras| 01/027/21 | Initial Risk Management Plan Draft |
-| 1.1 | Pierre-Alexis Barras | 02/02/21 | Pierre-Alexis Barras | 02/02/21 | Sprint 1 Release Risk Management Plan |
+| 1.0 | Nirmal Randhawa/Mickael Bou-Samra | 01/50/21 | Pierre-Alexis Barras| 01/027/21 | Initial Risk Management Plan Draft |
+| 1.1 | Pierre-Alexis Barras/Mickael Bou-Samra | 02/02/21 | Pierre-Alexis Barras | 02/02/21 | Sprint 1 Release Risk Management Plan |
 
 **UP Template Version:** 11/30/06
 
