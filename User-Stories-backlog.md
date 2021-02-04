@@ -28,4 +28,14 @@ As a distribution manager, I want to track each product’s current location, so
  
 As a supplier, I want to be able to display all of our inventories for bike parts,  such that our business partners can intelligently order them in accordance to the demand of the manufacturer.
  
+As a manager, I would like to register users into the ERP using a Email-password scheme.
+
+As a manager, I would like to register employees as authenticated users of the ERP.
+
+As the Product Owner, I would like the documents produced during Sprint 1 compiled into a cohesive report and added to the Wiki so that I may evaluate 
+the progress achieved during the sprint.
+
+As a DB Administrator, I would like to be able to refer to a DB that contains authentication information of users so that the ERP, developers, managers and users pull authentication data from a common resource.
+
+As a user, I would like to take the given Email and Password supplied to me by my manager to authenticate myself when accessing the ERP system.
 
