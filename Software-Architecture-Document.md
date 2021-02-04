@@ -83,7 +83,7 @@ The database handles all information about storage and user authentication.
 
    ### 4.2.1 Login and Registration
 
-#### Use Case Diagram for login and registration feature
+#### Use Case diagram for login and registration features
 
 ![](https://user-images.githubusercontent.com/44130679/106691346-58ddc100-65a1-11eb-936b-a3761a32f324.png)
 
@@ -95,8 +95,13 @@ So far only the User.js model has been implemented. You can find below the UML d
 
 # 6 DATA VIEW
 
+   ### 6.1 Login and Registration
+
+#### Sequence diagram for login and registration features
+![](https://user-images.githubusercontent.com/44130679/106840709-aecc6a80-666e-11eb-914a-e61b16f040a5.png)
 
 # 7 DEPLOYMENT VIEW
 
+#### Component diagram of the system
 ![](https://user-images.githubusercontent.com/44130679/106691362-5ed3a200-65a1-11eb-9b06-24dee73bae24.png)
 
