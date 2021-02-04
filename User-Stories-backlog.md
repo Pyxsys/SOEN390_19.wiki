@@ -1,4 +1,4 @@
-# User Stories Backlog for Sprint 1
+# User Stories Backlog 
  
 As a bike company, I want to manufacture bikes, and be able to offer various operations and services associated with our products, so the end-users can easily interact with the application.
  
