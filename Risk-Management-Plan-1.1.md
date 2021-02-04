@@ -128,6 +128,23 @@ The following table provides definitions for terms relevant to the Risk Manageme
 | ERP | Enterprise Resource Planning |
 | Clientele | Refers to users that interact with the application as customers of the users (eg. Raw Metal/Parts Vendor, End-Consumer) |
 
+# 2.5 Risk Monitoring, Controlling, and Reporting
+The level of risk on a project will be tracked, monitored and reported throughout the project lifecycle.  
+A “Top 10 Risk List” will be maintained by the project team and will be reported as a component of the project status reporting process for this project.  
+All project change requests will be analyzed for their possible impact to the project risks.
+Management will be notified of important changes to risk status as a component to the Executive Project Status Report.  
+
+The risk management team will be using a top-N (top 6 in this case) risk report to monitor risks for the ERP software. The evolution of the ERP software will give rise to new risks and all risks will have to be reprioritized. Our risk report contains the following information: the risk factors, ranks from this week and last week, potential impact, mitigating actions and time frame for resolution.
+
+| Rank This Week | Rank Last Week | Weeks on List | Risk Factor | Potential Impact | Time Frame for Resolution |
+|:--:|:--:|:--:|:----------------------|:------------|:-----------------|
+| 1 | 6 | 2 | New technologies used to implement software | Coding language and style may need to change, restructuring needed. | Immediate |
+| 2 | 5 | 2 | New functional requirements | Previous functional requirements may be affected. | Immediate |
+| 3 | 2 | 6 | Organizational risks | Difficult to spot, may highly impact software functionality. | Immediate |
+| 4 | 1 | 4 | Changes in ERP user interface | Impacts functionality | Validation complete by next week |
+| 5 | 3 | 4 | Performance risks | Fails to meet business requirements | Meeting must be held before end of the month. |
+| 6 | 3 | 5 | Creating mobile app based on web application | Expected loss of functionality in mobile app | Meeting must be held later on this year. | 
+ 
 
 
 
