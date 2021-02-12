@@ -1,4 +1,4 @@
-Total                                                                                                                                                                                                   | 20 | 12
+Total                                                                                                                                                                                                   | 20 | 14
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -- | --
 \- User Stories Backlog: completeness, meaningfulness, respect to format/conventions                                                                                                                    | 3  | 2 
 \- Software Architecture: completeness of Domain Model, Component diagram                                                                                                                               | 3  | 3 
