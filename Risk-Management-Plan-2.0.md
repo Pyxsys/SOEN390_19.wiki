@@ -4,8 +4,9 @@
 ## Version History
 | Version # | Implemented By | Revision Date | Approved By | Approval Date | Reason |
 |:----------|:---------------|:-------------:|:------------|:-------------:|:-------|
-| 1.0 | Nirmal Randhawa/Mickael Bou-Samra | 01/50/21 | Pierre-Alexis Barras| 01/027/21 | Initial Risk Management Plan Draft |
+| 1.0 | Nirmal Randhawa/Mickael Bou-Samra | 01/05/21 | Pierre-Alexis Barras| 01/27/21 | Initial Risk Management Plan Draft |
 | 1.1 | Pierre-Alexis Barras/Mickael Bou-Samra | 02/02/21 | Pierre-Alexis Barras | 02/02/21 | Sprint 1 Release Risk Management Plan |
+| 2.0 | Pierre-Alexis Barras | 02/23/21 | Pierre-Alexis Barras | 02/23/21 | Sprint 2 Release Risk Management Plan Draft |
 
 **UP Template Version:** 11/30/06
 
@@ -39,6 +40,7 @@ A Risk Management Log will be generated and updated as needed and will be stored
 | 9 | 01/28/2021 | Bike produced with defected parts | User, Manufacturer |
 | 10 | 01/29/2021 | Features requiring the implementation of incompatible software. | Developers, Product Owner |
 | 11 | 01/30/2021 | Inability to complete requirements/features by established deadline. | All parties |
+| 12 | 02/06/2021 | Users unable to set up project. | Product Owner, Users, Developers |
 
 ## 2.3 Risk Analysis
 All risks identified will be assessed to identify the range of possible project outcomes.  Qualification will be used to determine which risks are the top risks to pursue and respond to and which risks can be ignored.
@@ -73,9 +75,42 @@ The table below outlines the probability of each risk occurring and the impact i
 | 9 | Bike produced with defected parts | Low | Medium | High | Enforce a quality check before introducing parts into the system. |
 | 10 | Features requiring the implementation of incompatible software. | Medium | Medium | Medium | Produce code that is decoupled and modular. |
 | 11 | Inability to complete requirements/features by established deadline. | High | Medium | Medium | Enforce consistent progress updates on active tasks. |
+| 12 | Users unable to set up project. | Medium | High | High | Provide extensive instructions in project .README |
 
 **Risk Item Impact Matrix**
-<table><tbody><tr><td rowspan="4">Impact</td><td>High</td><td>Y: 1, 6</td><td>R: 4, 7, 8</td><td>R: </td></tr><tr><td>Medium</td><td>G: 5, 9</td><td>Y: 2, 10</td><td>R: 11</td></tr><tr><td>Low</td><td>G: </td><td>G: 3</td><td>Y: </td></tr><tr><td></td><td>Low</td><td>Medium</td><td>High</td></tr><tr><td></td><td colspan="4">Probability</td></tr></tbody></table>
+<table>
+  <tbody>
+    <tr>
+      <td rowspan="4">Impact</td>
+      <td>High</td>
+      <td>Y: 1, 6</td>
+      <td>R: 4, 7, 8, 12</td>
+      <td>R: </td>
+      </tr>
+    <tr>
+      <td>Medium</td>
+      <td>G: 5, 9</td>
+      <td>Y: 2, 10</td>
+      <td>R: 11</td>
+      </tr>
+    <tr>
+      <td>Low</td>
+      <td>G: </td>
+      <td>G: 3</td>
+      <td>Y: </td>
+      </tr>
+    <tr>
+      <td></td>
+      <td>Low</td>
+      <td>Medium</td>
+      <td>High</td>
+      </tr>
+    <tr>
+      <td></td>
+      <td colspan="4">Probability</td>
+      </tr>
+  </tbody>
+</table>
 
 ### 2.3.2 Quantitative Risk Analysis
 Analysis of risk events that have been prioritized using the qualitative risk analysis process and their effect on project activities will be estimated, a numerical rating applied to each risk based on this analysis, and then documented in this section of the risk management plan. A lower number signifies greater importance.
@@ -92,6 +127,7 @@ Analysis of risk events that have been prioritized using the qualitative risk an
 | 9 | Bike produced with defected parts | 9|
 | 10 | Features requiring the implementation of incompatible software. | 2|
 | 11 | Inability to complete requirements/features by established deadline. | 5 |
+| 12 | Users unable to set up project. | 1 |
 
 ## 2.4 Risk Response Planning
 Each major risk (those falling in the (R)ed & (Y)ellow zones) will be assigned to a project team member for monitoring purposes to ensure that the risk will not “fall through the cracks”.  
@@ -117,6 +153,7 @@ For each major risk that is to be mitigated or that is accepted, a course of act
 | 9 | Bike produced with defected parts | Enforce a quality check before introducing parts into the system. | - | Mitigate |
 | 10 | Features requiring the implementation of incompatible software. | Produce code that is decoupled and modular. | - | Avoid |
 | 11 | Inability to complete requirements/features by established deadline. | Enforce consistent progress updates on active tasks. | Prioritize more important requirements and use the time left over to work on the remaining tasks. | Accept |
+| 12 | Users unable to set up project. | Provide extensive instructions in project .README | - | Mitigate |
 
 # 3 Tools And Practices
 A Risk Log will be maintained by the project manager and will be reviewed as a standing agenda item for project team meetings.
@@ -134,17 +171,12 @@ A “Top 10 Risk List” will be maintained by the project team and will be repo
 All project change requests will be analyzed for their possible impact to the project risks.
 Management will be notified of important changes to risk status as a component to the Executive Project Status Report.  
 
-The risk management team will be using a top-N (top 6 in this case) risk report to monitor risks for the ERP software. The evolution of the ERP software will give rise to new risks and all risks will have to be reprioritized. Our risk report contains the following information: the risk factors, ranks from this week and last week, potential impact, mitigating actions and time frame for resolution.
+The risk management team will be using a top-N (top 5 in this case) risk report to monitor risks for the ERP software. The evolution of the ERP software will give rise to new risks and all risks will have to be reprioritized. Our risk report contains the following information: the risk factors, ranks from this week and last week, potential impact, mitigating actions and time frame for resolution.
 
-| Rank This Week | Rank Last Week | Weeks on List | Risk Factor | Potential Impact | Time Frame for Resolution |
-|:--:|:--:|:--:|:----------------------|:------------|:-----------------|
-| 1 | 6 | 2 | New technologies used to implement software | Coding language and style may need to change, restructuring needed. | Immediate |
-| 2 | 5 | 2 | New functional requirements | Previous functional requirements may be affected. | Immediate |
-| 3 | 2 | 6 | Organizational risks | Difficult to spot, may highly impact software functionality. | Immediate |
-| 4 | 1 | 4 | Changes in ERP user interface | Impacts functionality | Validation complete by next week |
-| 5 | 3 | 4 | Performance risks | Fails to meet business requirements | Meeting must be held before end of the month. |
-| 6 | 3 | 5 | Creating mobile app based on web application | Expected loss of functionality in mobile app | Meeting must be held later on this year. | 
- 
-
-
-
+| Rank | Risk Factor | Potential Impact | Time Frame for Resolution |  
+|:--:|:----------------------|:------------|:-----------------|  
+| 1 | Users unable to set up project. | No progress completed/Unusable application | Immediate |  
+| 2 | New functional requirements | Previous functional requirements may be affected. | Immediate |  
+| 3 | Organizational risks | Difficult to spot, may highly impact software functionality. | Immediate |  
+| 4 | Changes in ERP user interface | Impacts functionality | Validation complete by next week |  
+| 5 | Inability to complete requirements/features by established deadline. | Fails to meet business requirements | Meetings must be held after PO meeting. |  
