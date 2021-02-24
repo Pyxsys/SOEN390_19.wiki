@@ -7,6 +7,7 @@
 |:----------|:---------------|:-------------:|:------------|:-------------:|:-------|
 | 1.0 | Nirmal Randhawa | 31/01/21 | Kaysse Rachid | 01/02/21 | Initial Version |
 | 1.1 | Kaysse Rachid | 02/02/21 | Nirmal Randhawa | 02/02/21 | Diagrams (use case, model, component) |
+| 1.2 | Nirmal Randhawa | 02/02/21 | Kaysse Rachid | 24/02/21 | Diagrams (model) |
 
 # 1 INTRODUCTION
 ## 1.1 PURPOSE
@@ -89,9 +90,9 @@ The database handles all information about storage and user authentication.
 
 # 5 LOGICAL VIEW
 
-So far only the User.js model has been implemented. You can find below the UML diagram.
+So far the User.js, business (suppliers and clients), bike and bike part have been implemented. You can find below the UML diagram.
 
-![](https://user-images.githubusercontent.com/44130679/106691328-511e1c80-65a1-11eb-844f-e312bf531bbf.png)
+![](https://ibb.co/TH9FvH9)
 
 # 6 DATA VIEW
 
