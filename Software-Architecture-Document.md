@@ -92,7 +92,7 @@ The database handles all information about storage and user authentication.
 
 So far the User.js, business (suppliers and clients), bike and bike part have been implemented. You can find below the UML diagram.
 
-![](https://ibb.co/TH9FvH9)
+
 
 # 6 DATA VIEW
 
