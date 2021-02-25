@@ -7,7 +7,9 @@
 |:----------|:---------------|:-------------:|:------------|:-------------:|:-------|
 | 1.0 | Nirmal Randhawa | 31/01/21 | Kaysse Rachid | 01/02/21 | Initial Version |
 | 1.1 | Kaysse Rachid | 02/02/21 | Nirmal Randhawa | 02/02/21 | Diagrams (use case, model, component) |
-| 1.2 | Nirmal Randhawa | 02/02/21 | Kaysse Rachid | 24/02/21 | Diagrams (model) |
+| 1.2.1 | Nirmal Randhawa | 02/02/21 | Kaysse Rachid | 24/02/21 | Diagrams (model) |
+| 1.2.2 | Kaysse Rachid | 02/02/21 | Nirmal Randhawa | 24/02/21 | Diagrams (component) |
+
 
 # 1 INTRODUCTION
 ## 1.1 PURPOSE
@@ -90,9 +92,9 @@ The database handles all information about storage and user authentication.
 
 # 5 LOGICAL VIEW
 
-So far the User.js, business (suppliers and clients), bike and bike part have been implemented. You can find below the UML diagram.
+So far the User, Business (with Suppliers and Clients), Bike and BikePart model have been implemented. You can find below the UML diagram.
 
-
+![](https://user-images.githubusercontent.com/44130679/109085593-f7100300-76d7-11eb-8a27-421336f1c491.png)
 
 # 6 DATA VIEW
 
@@ -104,5 +106,7 @@ So far the User.js, business (suppliers and clients), bike and bike part have be
 # 7 DEPLOYMENT VIEW
 
 #### Component diagram of the system
-![](https://user-images.githubusercontent.com/44130679/106691362-5ed3a200-65a1-11eb-9b06-24dee73bae24.png)
+
+We updated the Models and Routes necessary for the Inventory feature on the following component diagram.
+![](https://user-images.githubusercontent.com/44130679/109085510-d34cbd00-76d7-11eb-9c1a-49b956b961cd.png)
 
