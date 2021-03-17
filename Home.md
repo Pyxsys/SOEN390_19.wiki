@@ -1,1 +1,21 @@
-Welcome to the SOEN390_19 wiki!
+# Welcome to the SOEN390_19 wiki!
+### Development Documents
+> [Repository Code Style and Conventions](https://github.com/Pyxsys/SOEN390_19/wiki/Code-Style-for-ERP-project)  
+
+***
+
+## Sprint 3 (March 04th 2021)
+> ### [Kanban Board](https://github.com/Pyxsys/SOEN390_19/projects/6)
+> ### Sprint 3 Report
+>> [Software Architecture Document](https://github.com/Pyxsys/SOEN390_19/wiki)  
+>> [UI Wireframes](https://github.com/Pyxsys/SOEN390_19/wiki)  
+>> [Risk Management Plan](https://github.com/Pyxsys/SOEN390_19/wiki)  
+>> [Testing Plan](https://github.com/Pyxsys/SOEN390_19/wiki)  
+
+## Sprint 2 (February 25th 2021)
+> ### [Kanban Board](https://github.com/Pyxsys/SOEN390_19/projects/3)
+> ### Sprint 2 Report
+>> [Software Architecture Document](https://github.com/Pyxsys/SOEN390_19/wiki/Software-Architecture-Document)  
+>> [UI Wireframes](https://github.com/Pyxsys/SOEN390_19/wiki/UI-Sprint-2)  
+>> [Risk Management Plan](https://github.com/Pyxsys/SOEN390_19/wiki/Risk-Management-Plan)  
+>> [Testing Plan](https://github.com/Pyxsys/SOEN390_19/wiki/Testing-plan)  
