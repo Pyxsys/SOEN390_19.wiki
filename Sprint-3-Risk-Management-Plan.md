@@ -79,6 +79,7 @@ The table below outlines the probability of each risk occurring and the impact i
 | 11 | Inability to complete requirements/features by established deadline. | High | Medium | Medium | Enforce consistent progress updates on active tasks. |
 | 12 | Users unable to set up project. | Medium | High | High | Provide extensive instructions in project .README |
 | 13 | CI delays project advancement. | Medium | low | low | Produce effective tests and good code to pass all checks.|
+
 **Risk Item Impact Matrix**
 <table>
   <tbody>
