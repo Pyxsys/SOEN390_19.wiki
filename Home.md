@@ -7,7 +7,7 @@
 ## Sprint 3 (March 04th 2021)
 > ### [Kanban Board](https://github.com/Pyxsys/SOEN390_19/projects/6)
 > ### Sprint 3 Report
->> [Software Architecture Document](https://github.com/Pyxsys/SOEN390_19/wiki)  
+>> [Software Architecture Document](https://github.com/Pyxsys/SOEN390_19/wiki/UI-Sprint-3)  
 >> [UI Wireframes](https://github.com/Pyxsys/SOEN390_19/wiki)  
 >> [Risk Management Plan](https://github.com/Pyxsys/SOEN390_19/wiki)  
 >> [Testing Plan](https://github.com/Pyxsys/SOEN390_19/wiki)  
