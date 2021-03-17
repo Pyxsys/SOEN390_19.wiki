@@ -7,6 +7,7 @@
 | 1.0 | Nirmal Randhawa/Mickael Bou-Samra | 01/05/21 | Pierre-Alexis Barras| 01/27/21 | Initial Risk Management Plan Draft |
 | 1.1 | Pierre-Alexis Barras/Mickael Bou-Samra | 02/02/21 | Pierre-Alexis Barras | 02/02/21 | Sprint 1 Release Risk Management Plan |
 | 2.0 | Pierre-Alexis Barras | 02/23/21 | Pierre-Alexis Barras | 02/23/21 | Sprint 2 Release Risk Management Plan Draft |
+| 2.1 | John Zeng | 03/17/21 | John Zeng | 03/17/21 | Sprint 3 Release Risk Management Plan Draft |
 
 **UP Template Version:** 11/30/06
 
