@@ -42,6 +42,7 @@ A Risk Management Log will be generated and updated as needed and will be stored
 | 10 | 01/29/2021 | Features requiring the implementation of incompatible software. | Developers, Product Owner |
 | 11 | 01/30/2021 | Inability to complete requirements/features by established deadline. | All parties |
 | 12 | 02/06/2021 | Users unable to set up project. | Product Owner, Users, Developers |
+| 13 | 03/11/2021 | CI delays project advancement. | All parties |
 
 ## 2.3 Risk Analysis
 All risks identified will be assessed to identify the range of possible project outcomes.  Qualification will be used to determine which risks are the top risks to pursue and respond to and which risks can be ignored.
