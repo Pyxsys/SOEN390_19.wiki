@@ -97,6 +97,8 @@ Reports should be made by the person who found the bug and take a the following 
 Different types of testing has been performed in the previous sprints;however, more testing tools and methods need to be brought to the future sprints. 
 Please notice that Travis CI has been implemented to continuously run tests on the project as development persists and changes are made. As for bugs, there is no doubt that more bugs and problems will emerge as development persists, it is almost impossible to detect them all; but still, with Travis CI, the developers will be able to perform more efficeint tests and detect problems. More bugs and problems will be specified in the future sprints. Travis CI could possibly delay project advancement, but that is manageable, possible solutions has been mentioned in the Risk Management Report. 
 
+Continuous integration tests can be seen running at https://travis-ci.com/github/Pyxsys/SOEN390_19.
+
 
 
 These will be added to the list of issues and should then be moved to the Bug Kanban board 
