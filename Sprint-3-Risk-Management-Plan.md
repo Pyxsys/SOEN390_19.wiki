@@ -158,7 +158,8 @@ For each major risk that is to be mitigated or that is accepted, a course of act
 | 10 | Features requiring the implementation of incompatible software. | Produce code that is decoupled and modular. | - | Avoid |
 | 11 | Inability to complete requirements/features by established deadline. | Enforce consistent progress updates on active tasks. | Prioritize more important requirements and use the time left over to work on the remaining tasks. | Accept |
 | 12 | Users unable to set up project. | Provide extensive instructions in project .README | - | Mitigate |
-| 13 | CI delays project advancement. | 
+| 13 | CI delays project advancement. | Produce effective tests and good code to pass all checks | - | Mitigate |
+
 
 # 3 Tools And Practices
 A Risk Log will be maintained by the project manager and will be reviewed as a standing agenda item for project team meetings.
