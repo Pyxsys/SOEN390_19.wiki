@@ -10,7 +10,7 @@
 >> [Software Architecture Document](https://github.com/Pyxsys/SOEN390_19/wiki/UI-Sprint-3)  
 >> [UI Wireframes](https://github.com/Pyxsys/SOEN390_19/wiki)  
 >> [Risk Management Plan](https://github.com/Pyxsys/SOEN390_19/wiki/Sprint-3-Risk-Management-Plan)  
->> [Testing Plan](https://github.com/Pyxsys/SOEN390_19/wiki)  
+>> [Testing Plan](https://github.com/Pyxsys/SOEN390_19/wiki/_new?wiki%5Bname%5D=_Sidebar)  
 
 ## Sprint 2 (February 25th 2021)
 > ### [Kanban Board](https://github.com/Pyxsys/SOEN390_19/projects/3)
