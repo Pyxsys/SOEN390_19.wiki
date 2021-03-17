@@ -78,7 +78,7 @@ The table below outlines the probability of each risk occurring and the impact i
 | 10 | Features requiring the implementation of incompatible software. | Medium | Medium | Medium | Produce code that is decoupled and modular. |
 | 11 | Inability to complete requirements/features by established deadline. | High | Medium | Medium | Enforce consistent progress updates on active tasks. |
 | 12 | Users unable to set up project. | Medium | High | High | Provide extensive instructions in project .README |
-
+| 13 | CI delays project advancement. | Medium | low | low | Produce effective tests and good code to pass all checks.|
 **Risk Item Impact Matrix**
 <table>
   <tbody>
@@ -130,6 +130,7 @@ Analysis of risk events that have been prioritized using the qualitative risk an
 | 10 | Features requiring the implementation of incompatible software. | 2|
 | 11 | Inability to complete requirements/features by established deadline. | 5 |
 | 12 | Users unable to set up project. | 1 |
+| 13 | CI delays project advancement. | 8 |
 
 ## 2.4 Risk Response Planning
 Each major risk (those falling in the (R)ed & (Y)ellow zones) will be assigned to a project team member for monitoring purposes to ensure that the risk will not “fall through the cracks”.  
@@ -156,6 +157,7 @@ For each major risk that is to be mitigated or that is accepted, a course of act
 | 10 | Features requiring the implementation of incompatible software. | Produce code that is decoupled and modular. | - | Avoid |
 | 11 | Inability to complete requirements/features by established deadline. | Enforce consistent progress updates on active tasks. | Prioritize more important requirements and use the time left over to work on the remaining tasks. | Accept |
 | 12 | Users unable to set up project. | Provide extensive instructions in project .README | - | Mitigate |
+| 13 | CI delays project advancement. | 
 
 # 3 Tools And Practices
 A Risk Log will be maintained by the project manager and will be reviewed as a standing agenda item for project team meetings.
