@@ -9,7 +9,7 @@
 > ### Sprint 3 Report
 >> [Software Architecture Document](https://github.com/Pyxsys/SOEN390_19/wiki/UI-Sprint-3)  
 >> [UI Wireframes](https://github.com/Pyxsys/SOEN390_19/wiki)  
->> [Risk Management Plan](https://github.com/Pyxsys/SOEN390_19/wiki)  
+>> [Risk Management Plan](https://github.com/Pyxsys/SOEN390_19/wiki/Sprint-3-Risk-Management-Plan)  
 >> [Testing Plan](https://github.com/Pyxsys/SOEN390_19/wiki)  
 
 ## Sprint 2 (February 25th 2021)
