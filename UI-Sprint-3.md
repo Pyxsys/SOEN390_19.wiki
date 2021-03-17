@@ -95,7 +95,7 @@ The database handles all information about storage and user authentication.
 
 So far the User, Business (with Suppliers and Clients), Bike and BikePart model have been implemented. You can find below the UML diagram.
 
-![](https://user-images.githubusercontent.com/44130679/109085593-f7100300-76d7-11eb-8a27-421336f1c491.png)
+![sprint3](https://user-images.githubusercontent.com/55070599/111527546-01836100-879b-11eb-96d4-70bc4342ec7b.PNG)
 
 # 6 DATA VIEW
 
