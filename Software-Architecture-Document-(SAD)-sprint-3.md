@@ -91,6 +91,8 @@ The database handles all information about storage and user authentication.
 
 ![](https://user-images.githubusercontent.com/44130679/106691346-58ddc100-65a1-11eb-936b-a3761a32f324.png)
 
+   ### 4.2.2 Bike assembly and Inventory
+
 # 5 LOGICAL VIEW
 
 So far the User, Business (with Suppliers and Clients), Bike, BikePart, Schedule and Assembler model have been implemented. You can find below the UML diagram.
