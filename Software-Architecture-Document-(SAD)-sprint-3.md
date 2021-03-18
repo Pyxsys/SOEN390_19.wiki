@@ -92,6 +92,7 @@ The database handles all information about storage and user authentication.
 ![](https://user-images.githubusercontent.com/44130679/106691346-58ddc100-65a1-11eb-936b-a3761a32f324.png)
 
    ### 4.2.2 Bike assembly and Inventory
+![sp 3 use case new](https://user-images.githubusercontent.com/55070599/111568236-5a72e980-87db-11eb-84b4-bb5ac0f639b0.PNG)
 
 # 5 LOGICAL VIEW
 
