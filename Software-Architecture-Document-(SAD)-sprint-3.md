@@ -112,4 +112,4 @@ So far the User, Business (with Suppliers and Clients), Bike, BikePart, Schedule
 #### Component diagram of the system
 
 We updated the Models and Routes necessary for the Inventory feature on the following component diagram.
-![](https://user-images.githubusercontent.com/44130679/109085510-d34cbd00-76d7-11eb-9c1a-49b956b961cd.png)
+![](https://user-images.githubusercontent.com/44130679/111579255-15739680-878c-11eb-8b04-f692aa6383b9.png)
