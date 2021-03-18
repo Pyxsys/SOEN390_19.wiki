@@ -9,7 +9,8 @@
 | 1.1 | Kaysse Rachid | 02/02/21 | Nirmal Randhawa | 02/02/21 | Diagrams (use case, model, component) |
 | 1.2.1 | Nirmal Randhawa | 02/02/21 | Kaysse Rachid | 24/02/21 | Diagrams (model) |
 | 1.2.2 | Kaysse Rachid | 02/02/21 | Nirmal Randhawa | 24/02/21 | Diagrams (component) |
-| 1.3.1 | John Zeng | 11/03/21 | Kaysse Rachid | 17/03/21 | Diagrams (model, component) |
+| 1.3.1 | John Zeng | 11/03/21 | Kaysse Rachid | 17/03/21 | Diagrams (model, use-case) |
+| 1.3.2 | Kaysse Rachid | 16/03/21 | John Zeng | 17/03/21 | Diagrams (sequence, component) |
 
 
 # 1 INTRODUCTION
@@ -106,6 +107,9 @@ So far the User, Business (with Suppliers and Clients), Bike, BikePart, Schedule
 
 #### Sequence diagram for login and registration features
 ![](https://user-images.githubusercontent.com/44130679/106840709-aecc6a80-666e-11eb-914a-e61b16f040a5.png)
+
+   ### 6.2 Bike Assembly
+![](https://user-images.githubusercontent.com/44130679/111583212-70a88780-8792-11eb-9c26-6822965385e5.png)
 
 # 7 DEPLOYMENT VIEW
 
