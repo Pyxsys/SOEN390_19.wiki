@@ -1,6 +1,6 @@
 # Software Architecture Document (SAD)
 
-### **Version 1.2.3** <br/>
+### **Version 1.3.1** <br/>
 ***
 ## Version History
 | Version # | Implemented By | Revision Date | Approved By | Approval Date | Reason |
@@ -9,7 +9,7 @@
 | 1.1 | Kaysse Rachid | 02/02/21 | Nirmal Randhawa | 02/02/21 | Diagrams (use case, model, component) |
 | 1.2.1 | Nirmal Randhawa | 02/02/21 | Kaysse Rachid | 24/02/21 | Diagrams (model) |
 | 1.2.2 | Kaysse Rachid | 02/02/21 | Nirmal Randhawa | 24/02/21 | Diagrams (component) |
-| 1.2.3 | John Zeng | 11/03/21 | Kaysse Rachid | 17/03/21 | Diagrams (model, component) |
+| 1.3.1 | John Zeng | 11/03/21 | Kaysse Rachid | 17/03/21 | Diagrams (model, component) |
 
 
 # 1 INTRODUCTION
