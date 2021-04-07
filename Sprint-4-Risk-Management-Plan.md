@@ -8,6 +8,7 @@
 | 1.1 | Pierre-Alexis Barras/Mickael Bou-Samra | 02/02/21 | Pierre-Alexis Barras | 02/02/21 | Sprint 1 Release Risk Management Plan |
 | 2.0 | Pierre-Alexis Barras | 02/23/21 | Pierre-Alexis Barras | 02/23/21 | Sprint 2 Release Risk Management Plan Draft |
 | 3.0 | John Zeng | 03/17/21 | John Zeng | 03/17/21 | Sprint 3 Release Risk Management Plan Draft |
+| 4.0 | John Zeng | 04/07/21 | John Zeng | 04/07/21 | Sprint 4 Release Risk Management Plan Draft |
 
 **UP Template Version:** 11/30/06
 
