@@ -4,7 +4,7 @@
 
 ***
 ## Sprint 4 (April 08th 2021)
-> ### [Kanban Board](https://github.com/Pyxsys/SOEN390_19/projects/6)
+> ### [Kanban Board](https://github.com/Pyxsys/SOEN390_19/projects/5)
 > ### Sprint 4 Report
 >> [Software Architecture Document](https://github.com/Pyxsys/SOEN390_19/wiki/Software-Architecture-Document-(SAD)-sprint-3)  
 >> [UI Wireframes](https://github.com/Pyxsys/SOEN390_19/wiki/Sprint-3-UI-Wireframes)  
