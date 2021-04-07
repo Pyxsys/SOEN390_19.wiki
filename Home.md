@@ -9,7 +9,7 @@
 >> [Software Architecture Document](https://github.com/Pyxsys/SOEN390_19/wiki/Software-Architecture-Document-(SAD)-sprint-4)  
 >> [UI Wireframes](https://github.com/Pyxsys/SOEN390_19/wiki/Sprint-3-UI-Wireframes)  
 >> [Risk Management Plan](https://github.com/Pyxsys/SOEN390_19/wiki/Sprint-4-Risk-Management-Plan)  
->> [Testing Plan](https://github.com/Pyxsys/SOEN390_19/wiki/Sprint-3-Testing-Plan)
+>> [Testing Plan](https://github.com/Pyxsys/SOEN390_19/wiki/Sprint-4-Testing-Plan)
 
 
 ## Sprint 3 (March 04th 2021)
