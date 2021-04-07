@@ -11,6 +11,7 @@
 | 1.2.2 | Kaysse Rachid | 02/02/21 | Nirmal Randhawa | 24/02/21 | Diagrams (component) |
 | 1.3.1 | John Zeng | 11/03/21 | Kaysse Rachid | 17/03/21 | Diagrams (model, use-case) |
 | 1.3.2 | Kaysse Rachid | 16/03/21 | John Zeng | 17/03/21 | Diagrams (sequence, component) |
+| 1.3.3 | John Zeng | 07/04/21 | Kaysse Rachid | 07/04/21 | Diagrams (model, use-case) |
 
 
 # 1 INTRODUCTION
