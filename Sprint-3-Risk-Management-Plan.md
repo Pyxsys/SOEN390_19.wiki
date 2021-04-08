@@ -45,6 +45,7 @@ A Risk Management Log will be generated and updated as needed and will be stored
 | 12 | 02/06/2021 | Users unable to set up project. | Product Owner, Users, Developers |
 | 13 | 03/11/2021 | CI delays project advancement. | All parties |
 
+
 ## 2.3 Risk Analysis
 All risks identified will be assessed to identify the range of possible project outcomes.  Qualification will be used to determine which risks are the top risks to pursue and respond to and which risks can be ignored.
 The risks identified can all pose a threat to the system however there are some risks that are more serious and can lead to more serious consequences so they must be tackled first. 
