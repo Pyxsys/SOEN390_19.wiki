@@ -94,8 +94,11 @@ The database handles all information about storage and user authentication.
 ![](https://user-images.githubusercontent.com/44130679/106691346-58ddc100-65a1-11eb-936b-a3761a32f324.png)
 
    ### 4.2.2 Bike assembly and Inventory
-#### Use Case daigram for assemble bikes and add to inventory
+#### Use Case diagram for assemble bikes and add to inventory
 ![sp 3 use case new](https://user-images.githubusercontent.com/55070599/111568236-5a72e980-87db-11eb-84b4-bb5ac0f639b0.PNG)
+
+  ### 4.2.3 Accounting
+### Use Case diagram for accounting
 
 # 5 LOGICAL VIEW
 
@@ -113,7 +116,7 @@ So far the User, Business (with Suppliers and Clients), Bike, BikePart, Schedule
    ### 6.2 Bike Assembly
 ![](https://user-images.githubusercontent.com/44130679/111583212-70a88780-8792-11eb-9c26-6822965385e5.png)
 
-   ### 6.3 Accounting
+  
 
 # 7 DEPLOYMENT VIEW
 
