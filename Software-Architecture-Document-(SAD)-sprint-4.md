@@ -1,6 +1,6 @@
 # Software Architecture Document (SAD)
 
-### **Version 1.3.1** <br/>
+### **Version 1.3.3** <br/>
 ***
 ## Version History
 | Version # | Implemented By | Revision Date | Approved By | Approval Date | Reason |
