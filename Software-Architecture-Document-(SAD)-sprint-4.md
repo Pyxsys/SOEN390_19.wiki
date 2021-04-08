@@ -113,6 +113,8 @@ So far the User, Business (with Suppliers and Clients), Bike, BikePart, Schedule
    ### 6.2 Bike Assembly
 ![](https://user-images.githubusercontent.com/44130679/111583212-70a88780-8792-11eb-9c26-6822965385e5.png)
 
+   ### 6.3 Accounting
+
 # 7 DEPLOYMENT VIEW
 
 #### Component diagram of the system
