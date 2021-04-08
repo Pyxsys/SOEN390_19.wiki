@@ -98,7 +98,8 @@ The database handles all information about storage and user authentication.
 ![sp 3 use case new](https://user-images.githubusercontent.com/55070599/111568236-5a72e980-87db-11eb-84b4-bb5ac0f639b0.PNG)
 
   ### 4.2.3 Accounting
-### Use Case diagram for accounting
+#### Use Case diagram for accounting
+![390 sprint 4](https://user-images.githubusercontent.com/55070599/113955553-8881a180-984e-11eb-94aa-0dbced54997f.PNG)
 
 # 5 LOGICAL VIEW
 
