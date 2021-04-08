@@ -11,7 +11,8 @@
 | 1.2.2 | Kaysse Rachid | 02/02/21 | Nirmal Randhawa | 24/02/21 | Diagrams (component) |
 | 1.3.1 | John Zeng | 11/03/21 | Kaysse Rachid | 17/03/21 | Diagrams (model, use-case) |
 | 1.3.2 | Kaysse Rachid | 16/03/21 | John Zeng | 17/03/21 | Diagrams (sequence, component) |
-| 1.3.3 | John Zeng | 07/04/21 | Kaysse Rachid | 07/04/21 | Diagrams (model, use-case) |
+| 1.4.1 | John Zeng | 07/04/21 | Kaysse Rachid | 07/04/21 | Diagrams (model, use-case) |
+| 1.4.2 | Kaysse Rachid | 07/04/21 | John Zeng | 07/04/21 | Diagrams (sequence, component) |
 
 
 # 1 INTRODUCTION
@@ -117,11 +118,12 @@ So far the User, Business (with Suppliers and Clients), Bike, BikePart, Schedule
    ### 6.2 Bike Assembly
 ![](https://user-images.githubusercontent.com/44130679/111583212-70a88780-8792-11eb-9c26-6822965385e5.png)
 
-  
+  ### 6.3 Accounting
+![](https://user-images.githubusercontent.com/44130679/113972440-9e6c7380-9808-11eb-842f-92cf3fb626aa.png)
 
 # 7 DEPLOYMENT VIEW
 
 #### Component diagram of the system
 
-We updated the Models and Routes necessary for the Inventory feature on the following component diagram.
-![](https://user-images.githubusercontent.com/44130679/111579255-15739680-878c-11eb-8b04-f692aa6383b9.png)
+We updated the Models and Routes necessary for the Accounting feature on the following component diagram.
+![](https://user-images.githubusercontent.com/44130679/113972374-8694ef80-9808-11eb-876a-30de636d3005.png)
