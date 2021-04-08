@@ -99,9 +99,9 @@ The database handles all information about storage and user authentication.
 
 # 5 LOGICAL VIEW
 
-So far the User, Business (with Suppliers and Clients), Bike, BikePart, Schedule and Assembler model have been implemented. You can find below the UML diagram.
+So far the User, Business (with Suppliers and Clients), Bike, BikePart, Schedule and Assembler model have been implemented. You can find below the UML diagram. Accounting has been added to the sprint.
 
-![390 s3 final](https://user-images.githubusercontent.com/55070599/111558212-50e08600-87c9-11eb-925c-d3a166f85883.PNG)
+
 # 6 DATA VIEW
 
    ### 6.1 Login and Registration
