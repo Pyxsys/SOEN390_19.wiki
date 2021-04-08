@@ -99,7 +99,7 @@ Please notice that Travis CI has been implemented to continuously run tests on t
 Continuous integration tests can be seen running at https://travis-ci.com/github/Pyxsys/SOEN390_19.
 
 # Jest
-For the current sprint, a new testing tool has been added, that is Jest, and the team perform some tests. Test coverages for the current sprint can be reached at Server\coverage\index.html
+For the current sprint, a new testing tool has been added, that is Jest, and new tests have been performed as well. Test coverages and detailed results for the current sprint can be reached at Server\coverage\index.html
 
 
 
